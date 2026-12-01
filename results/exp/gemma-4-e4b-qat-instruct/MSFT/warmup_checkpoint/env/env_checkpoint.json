@@ -1,0 +1,11 @@
+{
+  "env_date_path": {
+    "MSFT": "data/msft.json"
+  },
+  "start_date": "2020-09-30",
+  "end_date": "2020-09-30",
+  "symbol": [
+    "MSFT"
+  ],
+  "momentum_window_size": 3
+}

@@ -1,0 +1,11 @@
+{
+  "env_date_path": {
+    "HON": "data/hon.json"
+  },
+  "start_date": "2020-08-06",
+  "end_date": "2020-09-30",
+  "symbol": [
+    "HON"
+  ],
+  "momentum_window_size": 3
+}

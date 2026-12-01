@@ -1,0 +1,11 @@
+{
+  "env_date_path": {
+    "ETH": "data/eth.json"
+  },
+  "start_date": "2023-04-02",
+  "end_date": "2023-04-02",
+  "symbol": [
+    "ETH"
+  ],
+  "momentum_window_size": 3
+}

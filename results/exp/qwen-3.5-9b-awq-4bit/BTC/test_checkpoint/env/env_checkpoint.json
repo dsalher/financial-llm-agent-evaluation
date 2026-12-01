@@ -1,0 +1,11 @@
+{
+  "env_date_path": {
+    "BTC": "data/btc.json"
+  },
+  "start_date": "2023-11-05",
+  "end_date": "2023-11-05",
+  "symbol": [
+    "BTC"
+  ],
+  "momentum_window_size": 3
+}

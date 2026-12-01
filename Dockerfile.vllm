@@ -1,0 +1,4 @@
+FROM vllm/vllm-openai:latest
+#RUN apt-get update && apt-get install -y git
+#RUN pip install git+https://github.com/huggingface/transformers.git
+RUN pip install --upgrade transformers

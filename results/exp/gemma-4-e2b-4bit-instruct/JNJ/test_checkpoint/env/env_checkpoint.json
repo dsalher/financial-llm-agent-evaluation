@@ -1,0 +1,11 @@
+{
+  "env_date_path": {
+    "JNJ": "data/jnj.json"
+  },
+  "start_date": "2021-05-06",
+  "end_date": "2021-05-06",
+  "symbol": [
+    "JNJ"
+  ],
+  "momentum_window_size": 3
+}
